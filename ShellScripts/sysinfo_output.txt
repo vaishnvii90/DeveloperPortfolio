@@ -1,0 +1,52 @@
+System Information Report
+Name: VAISHNAVI PANDEY | Roll number: 2601010146
+Date: SAT Dec  5 20:28:14 PST 2026
+
+CPU:
+Apple M5
+Physical cores: 10
+
+Memory:
+Total memory: 16 GB
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     8491.
+Pages active:                                 392308.
+Pages inactive:                               394302.
+Pages speculative:                               403.
+Pages throttled:                                   0.
+Pages wired down:                             150443.
+Pages purgeable:                               13879.
+"Translation faults":                      322413012.
+Pages copy-on-write:                        11872878.
+Pages zero filled:                         285478647.
+Pages reactivated:                          15345396.
+Pages purged:                                2947191.
+File-backed pages:                            239805.
+Anonymous pages:                              547208.
+Pages stored in compressor:                   236299.
+Pages occupied by compressor:                  60510.
+Decompressions:                              9295417.
+Compressions:                               13031905.
+Pageins:                                    11679957.
+Pageouts:                                      87188.
+Swapins:                                       13507.
+Swapouts:                                      44432.
+Pages tagged:                                 127711.
+Pages tagged resident:                        109665.
+Pages tagged compressed:                       18046.
+Pages tag-storage:                             32768.
+Pages tag-storage holding tags:                 7477.
+Pages tag-storage free:                          122.
+Pages tag-storage non-tag pageable:            25092.
+Pages tag-storage non-tag wired:                  77.
+Bytes of compressed tags:                    2619008.
+Tagged compressions:                          530615.
+Tagged decompressions:                        457425.
+
+Top 3 processes by CPU usage:
+27039 /System/Library/  34.6
+29847 /Applications/Go  13.3
+96942 /usr/libexec/tru   6.4
+  168 /System/Library/   2.9
+
+Report generated successfully.
