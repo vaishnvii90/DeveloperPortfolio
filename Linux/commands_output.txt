@@ -1,0 +1,126 @@
+
+total 240
+drwxr-x---+  59 vaishnvii90  staff   1888  2 Dec 21:23 .
+drwxr-xr-x    5 root            admin    160 19 Oct 06:52 ..
+drwxr-xr-x@   3 vaishnvii90  staff     96 11 Nov 18:46 .agents
+drwxr-xr-x@   6 vaishnvii90  staff    192 11 Nov 19:37 .cache
+-r--------    1 vaishnvii90  staff      7 19 Oct 06:52 .CFUserTextEncoding
+drwxr-xr-x@  11 vaishnvii90  staff   352 11 Nov 19:47 .claude
+-rw-------    1 vaishnvii90  staff   3679 11 Nov 19:47 .claude.json
+drwxr-xr-x@   3 vaishnvii90  staff     96 11 Nov 18:16 .codeium
+drwxr-xr-x@  50 vaishnvii90  staff   1600  2 Dec 22:19 .codex
+drwxr-xr-x@   3 vaishnvii90  staff     96 11 Nov 18:48 .hermes
+drwxr-xr-x@   5 vaishnvii90  staff    160 11 Nov 19:37 .local
+drwxr-xr-x@   3 vaishnvii90  staff     96 11 Nov 18:45 .pinokio
+-rw-r--r--@   1 vaishnvii90  staff  28676  2 Dec 21:22 .DS_Store
+drwxr-xr-x   12 vaishnvii90  staff    384 21 Nov 17:49 .git
+-rw-r--r--    1 vaishnvii90  staff     29 13 Nov 20:48 .gitconfig
+drwxr-xr-x@   5 vaishnvii90  staff    160 11 Nov 18:18 .config
+drwxr-xr-x@  11 vaishnvii90  staff   352 11 Nov 19:47 .claude
+-rw-------    1 vaishnvii90  staff  3679 11 Nov 19:47 .claude.json
+drwxr-xr-x@   3 vaishnvii90  staff     96 11 Nov 18:16 .codeium
+drwxr-xr-x@   3 vaishnvii90  staff     96 11 Nov 18:46 .agents
+drwxr-xr-x@   6 vaishnvii90  staff    192 11 Nov 19:37 .cache
+drwxr-xr-x@   5 vaishnvii90  staff    160 11 Nov 18:16 .devin
+drwxr-xr-x@   3 vaishnvii90  staff     96 11 Nov 18:16 .devin-shared
+drwxr-xr-x@   3 vaishnvii90  staff     96 11 Nov 18:46 .hermes
+drwxr-xr-x@   5 vaishnvii90  staff    160 11 Nov 19:37 .local
+drwxr-xr-x@   2 vaishnvii90  staff     64 30 Nov 19:49 .matplotlib
+drwxr-xr-x    9 vaishnvii90  staff    288 11 Nov 19:44 .ollama
+drwxr-xr-x@   3 vaishnvii90  staff     96 18 Nov 18:45 .pinokio
+-rw-r--r--@   1 vaishnvii90  staff     26 19 Oct 21:36 .profile
+drwx------+   5 vaishnvii90  staff    160 30 Nov 19:34 .Trash
+drwxr-xr-x@   6 vaishnvii90  staff    192  6 Nov 23:49 .vscode
+drwxr-xr-x@   3 vaishnvii90  staff     96 19 Oct 21:33 .vscode-shared
+-rw-r--r--@   1 vaishnvii90  staff    108 11 Nov 19:20 .zprofile
+-rw-r--r--@   1 vaishnvii90  staff     47 20 Oct 12:41 .zprofile.pysave
+-rw-------    1 vaishnvii90  staff  38816  2 Dec 21:23 .zsh_history
+drwx------   26 vaishnvii90  staff    832  2 Dec 21:23 .zsh_sessions
+-rw-r--r--@   1 vaishnvii90  staff    108 11 Nov 19:20 .zshrc
+drwxr-xr-x    4 vaishnvii90  staff    128 10 Nov 20:50 apna college
+drwxr-xr-x    3 vaishnvii90  staff     96 11 Nov 19:45 Applications
+-rwxr-xr-x    1 vaishnvii90  staff    528 30 Oct 19:31 buggy_script.sh
+drwxr-xr-x    4 vaishnvii90  staff    128 17 Nov 15:24 cs
+drwxr-xr-x    4 vaishnvii90  staff    128 30 Oct 18:50 cse103_backups
+drwxr-xr-x    7 vaishnvii90  staff    224 13 Nov 21:04 cse103_lab
+-rwxr-xr-x    1 vaishnvii90  staff    449 30 Oct 19:31 defensive_script.sh
+drwx------@ 124 vaishnvii90  staff   3968  2 Dec 22:04 Desktop
+drwxr-xr-x    9 vaishnvii90  staff    288 29 Nov 14:37 developer-portfolio
+drwx------@   4 vaishnvii90  staff    128 11 Nov 19:40 Documents
+drwx------+  38 vaishnvii90  staff   1216 29 Nov 14:48 Downloads
+-rwxr-xr-x    1 vaishnvii90  staff    528 30 Oct 19:31 fixed_script.sh
+drwx------@  88 vaishnvii90  staff   2816 11 Nov 13:39 Library
+-rw-r--r--    1 vaishnvii90  staff     59 13 Nov 20:58 README.md
+drwx------    4 vaishnvii90  staff    128 12 Nov 22:15 Movies
+drwx------+   6 vaishnvii90  staff    192  9 Nov 15:57 Music
+drwx------+   6 vaishnvii90  staff    192 20 Oct 11:51 Pictures
+drwxr-xr-x@  30 vaishnvii90  staff    960 11 Nov 18:50 pinokio
+drwxr-xr-x@   3 vaishnvii90  staff     96 21 Nov 18:03 Postman
+drwxr-xr-x    4 vaishnvii90  staff    128 20 Oct 20:44 Projects
+drwxr-xr-x+   4 vaishnvii90  staff    128 19 Oct 06:52 Public
+drwxr-xr-x    2 vaishnvii90  staff     64 30 Nov 19:34 python capstone
+drwxr-xr-x    3 vaishnvii90  staff     96 22 Oct 12:38 python practical
+drwxr-xr-x    4 vaishnvii90  staff    128 30 Nov 19:37 python projrct
+drwxr-xr-x    3 vaishnvii90  staff     96 26 Nov 13:09 python test
+drwxr-xr-x    3 vaishnvii90  staff     96 19 Oct 21:35 python.py
+-rw-r--r--@   1 vaishnvii90  staff      0  9 Nov 16:31 yu.py
+
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+vaishnvii90   29847  13.0  5.4 1949709536 912592   ??  S     9:33PM   2:55.70 /Applications/Google Chrome.app/Contents/Frameworks/Google Chrome Framework.framework/Versions/158.0.8127.38/Helpers/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer).app/Contents/MacOS/Google Chrome Helper (Aperitif Renderer) --type=renderer --metrics-client-id=98cf9385-3646-46b0-a13e-1043ea1628a0 --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=163 --launch-time-ticks=99528733300 --shared-files --metrics-shmem-handle=1752395122,r,14527097395820016897,7955942797194760273,1572864 --field-trial-handle=1718379636,r,14696419750244727438,18299131587492210645,262144 --variations-seed-version=20261129-220842.066000-production --pseudonymization-salt-handle=1938764596,r,10218476249010455216,9320523251148120122,4 --trace-process-track-uuid=3190708999049696288 --seatbelt-client=162
+
+root               138   6.4  0.1 435375696 20512 ?? Rs 16Nov26 1:32.03 /System/Library/PrivateFrameworks/ApplePushService.framework/apsd
+_analyticsd        191   5.9  0.1 435371456 22640 ?? Ss 16Nov26 17:49.30 /System/Library/PrivateFrameworks/CoreAnalytics.framework/Support/analyticsd
+root               142   3.2  0.0 435358288 8304 ?? Rs 16Nov26 0:10.56 /usr/sbin/securityd -i
+_trustd          96942   1.4 0.1 435361776 15488 ?? Ss Mon02PM 0:39.67 /usr/libexec/trustd
+_windowserver      168   1.2 0.8 436098656 140224 ?? Ss 16Nov26 121:56.80 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+root               177   1.2 0.0 435358624 7088 ?? Ss 16Nov26 0:04.48 /usr/libexec/securityd_system
+_timed             140   1.0 0.0 435358608 7136 ?? Ss 16Nov26 0:24.88 /usr/libexec/timed
+vaishnvii90   27443 1.0 2.5 1949284208 423344 ?? S 9:12PM 2:28.32 /Applications/ChatGPT.app/Contents/Frameworks/Codex Framework.framework/Versions/158.0.8127.89/Helpers/Codex (Aperitif).app/Contents/MacOS/Codex (Aperitif) --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-GB --service-sandbox-type=none --user-data-dir=/Users/vaishnvii90/Library/Application Support/Codex
+
+Filesystem        Size    Used   Avail Capacity iused ifree %iused Mounted on
+/dev/disk3s1s1   460Gi    15Gi   332Gi 5% 459k 3.5G 0% /
+devfs            198Ki 198Ki 0Bi 100% 686 0 100% /dev
+/dev/disk3s6     460Gi 1.0Gi 332Gi 1% 1 3.5G 0% /System/Volumes/VM
+/dev/disk3s2     460Gi 14Gi 332Gi 5% 510 3.5G 0% /System/Volumes/Preboot
+/dev/disk3s4     460Gi 1.0Gi 332Gi 1% 495 3.5G 0% /System/Volumes/Update
+/dev/disk1s2     550Mi 6.0Mi 528Mi 2% 1 5.4M 0% /System/Volumes/xarts
+/dev/disk1s1     550Mi 5.9Mi 528Mi 2% 45 5.4M 0% /System/Volumes/iSCPreboot
+/dev/disk1s3     550Mi 5.6Mi 528Mi 2% 864 5.4M 0% /System/Volumes/Hardware
+/dev/disk3s5     460Gi 93Gi 332Gi 22% 852k 3.5G 0% /System/Volumes/Data
+map auto_home 0Bi 0Bi 0Bi 100% 0 0 -
+/dev/disk2s1 5.0Gi 1.5Gi 3.5Gi 30% 50 37M 0% /System/Volumes/Update/SFR/mnt1
+/dev/disk3s1 460Gi 15Gi 332Gi 5% 459k 3.5G 0% /System/Volumes/Update/mnt1
+
+Mach Virtual Memory Statistics: (page size: 16384 bytes)
+Pages free: 8395
+Pages active: 396416
+Pages inactive: 395508
+Pages speculative: 452
+Pages throttled: 0
+Pages wired down: 144137
+Translation faults: 317836435
+Pages copy-on-write: 11742073
+Pages zero filled: 281826693
+Pages reactivated: 15337731
+Pages purged: 2934860
+File-backed pages: 242242
+Anonymous pages: 550134
+Pages stored in compressor: 241121
+Pages occupied by compressor: 61833
+Decompressions: 9286021
+Compressions: 13026614
+Pageins: 11657716
+Pageouts: 86894
+Swapins: 13460
+Swapouts: 44432
+Pages tagged: 126393
+Pages tagged resident: 107655
+Pages tagged compressed: 18738
+Pages tag-storage: 32768
+Pages tag-storage holding tags: 7540
+Pages tag-storage free: 184
+Pages tag-storage non-tag pageable: 24970
+Pages tag-storage non-tag wired: 74
+Bytes of compressed tags: 2756672
+Tagged compressions: 529430
+Tagged decompressions: 455570
