@@ -1,6 +1,6 @@
 # DeveloperPortfolio
 
-My student developer portfolio and coursework.
+My Student Developer portfolio and Projects.
 
 ## Sections
 
@@ -12,7 +12,7 @@ My student developer portfolio and coursework.
 ## Profiles
 
 - GitHub: [https://github.com/vaishnvii90](https://github.com/vaishnvii90)
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/vaishnavi-pandey-2732aa42b)
+- LinkedIn: [https://www.linkedin.com/in/vaishnavi-pandey-2732aa42b](https://www.linkedin.com/in/vaishnavi-pandey-2732aa42b)
 
 ## Screenshots
 
