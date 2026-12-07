@@ -1,2 +1,21 @@
 # DeveloperPortfolio
-A comprehensive CS Fundamentals project demonstrating Linux system profiling, shell scripting, API integration, and professional portfolio development.
+
+My student developer portfolio and coursework.
+
+## Sections
+
+- [Linux](https://github.com/vaishnvii90/DeveloperPortfolio/tree/main/Linux)
+- [ShellScripts](https://github.com/vaishnvii90/DeveloperPortfolio/tree/main/ShellScripts)
+- [API](https://github.com/vaishnvii90/DeveloperPortfolio/tree/main/API)
+- [Portfolio](https://github.com/vaishnvii90/DeveloperPortfolio/tree/main/Portfolio)
+
+## Profiles
+
+- GitHub: [https://github.com/vaishnvii90](https://github.com/vaishnvii90)
+- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/vaishnavi-pandey-2732aa42b)
+
+## Screenshots
+
+- [Backup demo](https://github.com/vaishnvii90/DeveloperPortfolio/blob/main/Screenshots/backup_demo.png)
+- [GitHub profile](https://github.com/vaishnvii90/DeveloperPortfolio/blob/main/Screenshots/github_profile.png)
+- [LinkedIn profile](https://github.com/vaishnvii90/DeveloperPortfolio/blob/main/Screenshots/linkedin_profile.png)
