@@ -1,6 +1,6 @@
 # DeveloperPortfolio
 
-My Student Developer portfolio and Projects.
+My Student Developer Portfolio and Projects.
 
 ## Sections
 
