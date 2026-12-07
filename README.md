@@ -1,6 +1,6 @@
 # DeveloperPortfolio
 
-My Student Developer Portfolio and Projects.
+A collection of my learning, projects, and technical work.
 
 ## Sections
 
